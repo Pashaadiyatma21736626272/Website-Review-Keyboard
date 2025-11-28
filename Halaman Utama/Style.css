@@ -1,0 +1,222 @@
+/* ---------------------------------Storage -------------------- */
+@font-face {
+  font-family: Judul Atas;
+  src: url(Fonts/Judulatas.ttf);
+}
+
+@font-face {
+  font-family: Keterangan Atas;
+  src: url(Fonts/Keteranganatas.ttf);
+}
+
+@font-face {
+  font-family: Tittle;
+  src: url(Fonts/Tittle.ttf);
+}
+
+@font-face {
+  font-family: Judul;
+  src: url(Fonts/Judul.ttf);
+}
+:root{
+	 --Background-Pertama: #ffffff;
+   --Background-Kedua: #304145;
+
+   --Warna-Tambahan: #6b3b0e;
+
+   --Warna-Teks-Pertama:#000000;
+   --Warna-Teks-Kedua: #ffffff;
+
+   --Warna-Icon-Pertama:#000000;
+   --Warna-Icon-Kedua:#ffffff;
+   
+	--container:1100px;
+  }
+
+/* ----------------------------------------------- Halaman Utama ------------------------------ */
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body{ 
+  background:var(--Background-Pertama); 
+  color:#111827; 
+  line-height:1.5; 
+}
+
+.container{ 
+  max-width:var(--container);
+  margin:0 auto; 
+  padding: 20px; 
+}
+
+/* ---------------------------------------------header-------------------------- */
+.site-header{ 
+  background:linear-gradient(169deg,#304145, #070707); 
+  color:white;
+ }
+ 
+.header-inner{ 
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+}
+
+.site-title{ 
+  font-size:1.50rem; 
+  margin:12px 0; 
+  font-family: Judul Atas, sans-serif ;
+
+}
+.site-title{
+  text-align: left;
+}
+
+/* --------------------------------------------Navigasi----------------------- */
+.main-nav a{ 
+  color:white; 
+  text-decoration:none; 
+  margin-left:1px; 
+  font-weight:600;
+  letter-spacing: 0rem; 
+  padding-right: 2rem;
+  font-size: 1rem;
+  font-family: Judul Atas;
+}
+
+
+#home { 
+  padding:48px 0; 
+  text-align:center; 
+  font-family: Keterangan Atas;
+}
+
+#home h2{
+  font-size: xx-large;
+  text-transform: capitalize;
+}
+
+
+#home p{
+  color:var(--Warna-Teks-Pertama);
+  font-family: Tittle;
+
+}
+
+/* ----------------------------------------------- brand ------------------------------ */
+.brand{
+  background-color: var(--Background-Kedua);
+  padding: 40px 0;
+}
+
+.brand{
+  display: grid;
+  padding-left: 6rem;
+  grid-template-columns: repeat(6,1fr);
+  gap: 20px;
+  border-radius: 60rem;
+}
+
+.brand img{
+  width: 5rem;
+  height: 4rem;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background-color: #ffffff;
+  background-size: co;
+  border-radius: 0.3rem;
+
+}
+
+/* --------------------------------- Barang ------------------------------ */
+
+.section-title{ 
+  font-size:1.25rem; 
+  margin-bottom:20px;
+  font-family: Keterangan Atas;
+  letter-spacing: 0.1rem;
+}
+
+.reviews-grid{ 
+  display:grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap:20px; 
+}
+
+.card{ 
+  background:var(--card); 
+  border-radius:8px; 
+  overflow:hidden; 
+  box-shadow:0 12px 12px rgba(15,23,42,0.06); 
+  display:flex; 
+  flex-direction:column; 
+}
+
+.card img{  
+  object-fit:cover; 
+}
+
+.card-body{ 
+  padding:16px; 
+  flex:1; 
+  display:flex; 
+  flex-direction:column; 
+}
+
+.card-body h3{ 
+  margin-top: 2rem; 
+  font-size:1.05rem; 
+  font-family: Judul;
+}
+
+.rating{ 
+  margin-left:auto; 
+  background:var(--Warna-Icon-Pertama); 
+  color:var(--Warna-Icon-Kedua); 
+  padding:6px 10px; 
+  border-radius:999px; 
+  font-weight:700; 
+  display:inline-block; 
+}
+
+.summary{ 
+  color:var(--muted); 
+  margin:8px 0; 
+  font-family: Tittle;
+}
+
+.card-body ul{ 
+  margin:6px 0 12px 16px; 
+  color:var(--muted); 
+}
+
+.read-more{ 
+  margin-top:auto; 
+  color:var(--Warna-Tambahan); 
+  text-decoration:none; 
+  font-weight:700; 
+  font-family: serif;
+}
+
+.specs-grid{ 
+  display:grid; 
+  grid-template-columns: repeat(3,1fr); 
+  gap:20px; 
+  margin-top:12px; 
+}
+
+.tips-section ol{ 
+  margin-left:18px; 
+  color:var(--muted); 
+}
+
+.site-footer{ 
+  padding: 1px 0; 
+  text-align:center; 
+  background-color:var(--Background-Kedua); 
+  color: var(--Warna-Teks-Kedua);
+}

@@ -1,0 +1,11 @@
+@media (max-width: 900px){
+	.reviews-grid{ grid-template-columns: repeat(2,1fr); }
+	.specs-grid{ grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 600px){
+	.header-inner{ flex-direction:column; align-items:flex-start; gap:8px; }
+	.main-nav a{ margin-left:8px; }
+	.reviews-grid{ grid-template-columns: 1fr; }
+	.specs-grid{ grid-template-columns: 1fr; }
+	.hero h2{ font-size:1.25rem; }
+}

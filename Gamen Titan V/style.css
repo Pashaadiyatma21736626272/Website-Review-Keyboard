@@ -1,0 +1,210 @@
+/* ---------------------------------Storage -------------------- */
+@font-face {
+  font-family: Judul Atas;
+  src: url(Fonts/Judulatas.ttf);
+}
+
+@font-face {
+  font-family: Keterangan Atas;
+  src: url(Fonts/Keteranganatas.ttf);
+}
+
+@font-face {
+  font-family: Tittle;
+  src: url(Fonts/Tittle.ttf);
+}
+
+@font-face {
+  font-family: Judul;
+  src: url(Fonts/Judul.ttf);
+}
+:root{
+	 --Background-Pertama: #ffffff;
+   --Background-Kedua: #304145;
+
+   --Warna-Tambahan: #6b3b0e;
+
+   --Warna-Teks-Pertama:#000000;
+   --Warna-Teks-Kedua: #ffffff;
+
+   --Warna-Icon-Pertama:#000000;
+   --Warna-Icon-Kedua:#ffffff;
+   
+	--container:1100px;
+  }
+
+/* ----------------------------------------------- Halaman Utama ------------------------------ */
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body{ 
+  background:var(--Background-Pertama); 
+  color:#111827; 
+  line-height:1.5; 
+}
+
+.container{ 
+  max-width:var(--container);
+  margin:0 auto; 
+  padding: 20px; 
+}
+
+/* ---------------------------------------------header-------------------------- */
+.site-header{ 
+  background:linear-gradient(169deg,#304145, #070707); 
+  color:white;
+ }
+ 
+.header-inner{ 
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+}
+
+.site-title{ 
+  font-size:1.50rem; 
+  margin:12px 0; 
+  font-family: Judul Atas, sans-serif ;
+
+}
+.site-title{
+  text-align: left;
+}
+
+/* --------------------------------------------Navigasi----------------------- */
+.main-nav a{ 
+  color:white; 
+  text-decoration:none; 
+  margin-left:1px; 
+  font-weight:600;
+  letter-spacing: 0rem; 
+  padding-right: 2rem;
+  font-size: 1rem;
+  font-family: Judul Atas;
+}
+
+#Keyboard{ 
+  padding: 5px 0; 
+  text-align: center;
+  font-family: Keterangan Atas;
+}
+
+#Keyboard h2{
+  text-align: center;
+  font-size: xx-large;
+  text-transform: capitalize;
+}
+
+
+#Keyboard p{
+  color:var(--Warna-Teks-Pertama);
+  font-family: Tittle;
+
+}
+
+/* ----------------------------------- Gambar ------------------ */
+
+.slider-wrapper{
+  position:relative;
+  max-width: 48rem;
+  margin: 0 auto;
+  margin-top: 3rem;
+  justify-content: center;
+}
+
+.slider{
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  box-shadow: 0 1.5rem 3rem -0.75rem hsla(0,0%, 0% 0.25);
+  border-radius: 0.5rem;
+  margin: 1rem 2rem;
+}
+.slider img {
+  flex: 1 0 100%;
+  scroll-snap-align: start;
+  object-fit: cover;
+}
+.slider-nav{
+  display: flex;
+  column-gap: 1rem;
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.slider-nav a{
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.75;
+  transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover {
+  opacity: 1;
+}
+
+/* --------------------------------Spesifikasi--------------- */
+
+.Spesifikasi-Keyboard h1 {
+  font-family: Judul;
+}
+
+.Spesifikasi-Keyboard p{
+  font-family: Tittle;
+  text-align: left;
+  padding-top: 1rem;
+}
+
+.Spesifikasi-Keyboard h4{
+  padding-top: 2rem;
+  text-align: left;
+  font-family: Judul;
+}
+
+.Spesifikasi-Keyboard ol li {
+  text-align: left;
+  line-height: 2rem;
+  font-family: Tittle;
+  letter-spacing: 0.0.1rem;
+}
+
+.Spesifikasi-Keyboard ol {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+}
+
+.Spesifikasi-Keyboard ul li span{
+  font-size: large;
+}
+
+.rating{ 
+  margin-left:auto; 
+  background:var(--Warna-Icon-Pertama); 
+  color:var(--Warna-Icon-Kedua); 
+  padding:30px 40px; 
+  border-radius:999px;  
+  display:inline-block; 
+}
+
+.rating{
+  font-size: x-large;
+  font-weight:700; 
+}
+
+/* ------------------------------------------- Footer --------------------- */
+.site-footer{ 
+  padding: 1px 0; 
+  text-align:center; 
+  background-color:var(--Background-Kedua); 
+  color: var(--Warna-Teks-Kedua);
+}
